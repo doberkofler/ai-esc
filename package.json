@@ -1,0 +1,49 @@
+{
+	"name": "esc",
+	"version": "1.0.0",
+	"description": "Flight scraper cli",
+	"main": "cli.ts",
+	"type": "module",
+	"scripts": {
+		"start": "node src/cli.ts",
+		"lint": "eslint src --ext .ts",
+		"typecheck": "tsc --noEmit",
+		"fix": "eslint . --ext .ts --fix && npm run format",
+		"format": "prettier --write \"src/**/*.ts\"",
+		"format:check": "prettier --check \"src/**/*.ts\"",
+		"test": "vitest run",
+		"test:coverage": "vitest run --coverage",
+		"ci": "npm run typecheck && npm run lint && npm run format:check && npm run test:coverage",
+		"example": "node src/cli.ts --city=naples"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"axios": "^1.13.4",
+		"chalk": "^5.6.2",
+		"cli-table3": "^0.6.5",
+		"commander": "^14.0.3",
+		"date-fns": "^4.1.0",
+		"ora": "^9.2.0",
+		"playwright": "^1.58.1",
+		"playwright-extra": "^4.3.6",
+		"puppeteer-extra-plugin-stealth": "^2.11.2"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.2",
+		"@types/node": "^25.2.0",
+		"@vitest/coverage-v8": "^4.0.18",
+		"eslint": "^9.39.2",
+		"eslint-plugin-jsdoc": "^62.5.0",
+		"eslint-plugin-n": "^17.23.2",
+		"eslint-plugin-promise": "^7.2.1",
+		"eslint-plugin-regexp": "^3.0.0",
+		"eslint-plugin-sonarjs": "^3.0.6",
+		"eslint-plugin-unicorn": "^62.0.0",
+		"prettier": "^3.8.1",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.54.0",
+		"vitest": "^4.0.18"
+	}
+}
